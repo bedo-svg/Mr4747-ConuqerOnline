@@ -166,7 +166,7 @@
         </div>
       </div>
 
-      <div class="note">المعادلة: (الرصيد ÷ 7) × 3.3</div>
+      <div class="note">المعادلة: (الرصيد ÷ 7) × 3.2</div>
 
       <div class="actions">
         <button id="clearBal">مسح</button>
@@ -217,7 +217,7 @@
 
     balInput.addEventListener("input", () => {
       const b = parseFloat(balInput.value);
-      balMIL.value = balInput.value ? floor1((b / 7) * 3.3) : "";
+      balMIL.value = balInput.value ? floor1((b / 7) * 3.2) : "";
     });
 
     document.getElementById("clearBal").onclick = () => {
